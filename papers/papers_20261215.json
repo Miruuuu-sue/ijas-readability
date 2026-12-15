@@ -1,0 +1,227 @@
+[
+  {
+    "arxiv_id": "2612.22962v1",
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "authors": [
+      "Sangli Teng",
+      "Huixuan Cheng",
+      "Andy Yat Ho Liu",
+      "Qiayuan Liao",
+      "Koushil Sreenath"
+    ],
+    "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/",
+    "categories": [
+      "cs.RO",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "published": "2026-12-14T18:59:51+00:00",
+    "updated": "2026-12-14T18:59:51+00:00",
+    "url": "http://arxiv.org/abs/2612.22962v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22962v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852526+00:00"
+  },
+  {
+    "arxiv_id": "2612.22960v1",
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "authors": [
+      "Ibrahim Engin Taze",
+      "Martin Masanes Didyk",
+      "Yashar Eftekhar Azam"
+    ],
+    "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally estimated. Both algorithms are independently tuned on training records and evaluated on four held-out realizations per damage and noise condition. All 64 held-out runs complete successfully. Stiffness identification is comparable, while the unscented method reduces the mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise. The Jacobian method performs better in the healthy hysteretic benchmark under baseline noise. These preliminary results demonstrate feasibility and scenario-dependent trade-offs, rather than universal superiority. The detailed derivation distinguishes exact input cancellation from approximate nonlinear statistical moments.",
+    "categories": [
+      "cs.LG",
+      "eess.SY",
+      "math.OC"
+    ],
+    "published": "2026-12-14T18:59:41+00:00",
+    "updated": "2026-12-14T18:59:41+00:00",
+    "url": "http://arxiv.org/abs/2612.22960v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22960v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852536+00:00"
+  },
+  {
+    "arxiv_id": "2612.22953v1",
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "authors": [
+      "Bihe Zhao",
+      "Xun Wang",
+      "Franziska Boenisch",
+      "Adam Dziedzic"
+    ],
+    "abstract": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents.",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-12-14T18:59:16+00:00",
+    "updated": "2026-12-14T18:59:16+00:00",
+    "url": "http://arxiv.org/abs/2612.22953v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22953v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852543+00:00"
+  },
+  {
+    "arxiv_id": "2612.22933v1",
+    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+    "authors": [
+      "Haoyan Yang",
+      "Sai Akhil Kogilathota",
+      "Xiang Li",
+      "Solha Park",
+      "Tianming Sha",
+      "Jiawei Zhou"
+    ],
+    "abstract": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development.",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2026-12-14T18:57:06+00:00",
+    "updated": "2026-12-14T18:57:06+00:00",
+    "url": "http://arxiv.org/abs/2612.22933v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22933v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852552+00:00"
+  },
+  {
+    "arxiv_id": "2612.22929v1",
+    "title": "The minimax regret of convex bandits on an interval",
+    "authors": [
+      "Andrew Gao",
+      "William Gao"
+    ],
+    "abstract": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals.",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-12-14T18:56:14+00:00",
+    "updated": "2026-12-14T18:56:14+00:00",
+    "url": "http://arxiv.org/abs/2612.22929v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22929v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852557+00:00"
+  },
+  {
+    "arxiv_id": "2612.22921v1",
+    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "authors": [
+      "Kisung Shin",
+      "Chang-Hoon Jeong",
+      "Hanwool Sul",
+      "Byoung-Tak Zhang"
+    ],
+    "abstract": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared representation still encodes past-task information after task performance has collapsed. Yet when the same protection budget is placed on one component at a time, protecting the actor preserves past-task performance and protecting the critic preserves the least. Guided by these findings, we introduce COMPASS (Component-wise Protection Assignment). During training, COMPASS measures how far each component has moved from what it learned on past tasks and spends a single function-space protection budget accordingly. Across task sequences with reward, dynamics, and observation shifts, COMPASS preserves past-task performance as well as the best hand-picked protection while learning new tasks about as quickly as an unprotected agent. Moreover, COMPASS outperforms methods that protect only the actor when training steps per task are limited and the next goal conflicts with the protected goals.",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "published": "2026-12-14T18:54:06+00:00",
+    "updated": "2026-12-14T18:54:06+00:00",
+    "url": "http://arxiv.org/abs/2612.22921v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22921v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852563+00:00"
+  },
+  {
+    "arxiv_id": "2612.22920v1",
+    "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "authors": [
+      "Wanying Dou",
+      "Linkai Peng",
+      "Zhixiang Wang",
+      "Ziliang Hong",
+      "Alexander Misharin",
+      "Ulas Bagci"
+    ],
+    "abstract": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state. Private Functional Maintenance (PFM) stores target inputs and logits after initial target training. At each scheduled repair, PFM holds the current shared state fixed and retunes only the earlier task's existing private adapter by knowledge distillation (PFM-KD). In a 36-run TweetEval grid, 30 runs meet the acquisition criterion; 28 of these exhibit persistent harm without maintenance. Estimated score gains with PFM are positive in all 28 cases. In a controlled mixed-task stream, periodic PFM reaches 92.51% QNLI accuracy versus 79.74% without maintenance. On held-out examples, PFM brings predictions closer on average to those made just after initial target training. Under hard routing, each private repair leaves non-target outputs unchanged.",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-12-14T18:54:04+00:00",
+    "updated": "2026-12-14T18:54:04+00:00",
+    "url": "http://arxiv.org/abs/2612.22920v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22920v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852569+00:00"
+  },
+  {
+    "arxiv_id": "2612.22916v1",
+    "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+    "authors": [
+      "Sajjad Karimi",
+      "Zuzana Koscova",
+      "Qiao Li",
+      "Gari D. Clifford",
+      "Viola Vaccarino",
+      "Amit J. Shah",
+      "and Reza Sameni"
+    ],
+    "abstract": "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for risk stratification in ischemic heart disease. However, T-wave morphology changes by heart rate, complicating its interpretation. For the QT interval, delayed adaptation to heart rate is well established as QT-RR hysteresis; T-amp may exhibit similar heart-rate dependence, differing between exercise and recovery at the same rate, while a single average value cannot capture these dynamics. Further research is needed to understand how T-amp dynamic patterns contribute to risk, particularly in ambulatory ECG, where heart-rate trajectories significantly differ across subjects.   We formulate T-amp adaptation to heart rate as a subject-specific system-identification problem. Using ambulatory Holter ECG, we train linear, LSTM, and Mamba sequence-to-sequence (Seq2Seq) models to predict per-beat T-amp from recent RR-interval history. Each trained model is then driven by a standardized stress-test heart rate sequence shared across subjects to extract subject-specific dynamic T-amp responses. These responses serve as subject-level features to classify post-myocardial-infarction (post-MI) patients versus controls. Models are developed on a post-MI/control cohort (282 training, 122 held-out participants), externally tested on a second post-MI/control cohort (388 participants), and compared with non-dynamical T-amp features as a baseline. On the external cohort, all three dynamic models achieved significantly higher AUROC than the baseline model (72.8-76.2% vs. 66.8%, DeLong p < 0.05), with no significant differences among dynamic models.   These findings suggest that T-amp adaptation to heart rate can be used as a biologically interpretable phenotype for prospective evaluation.",
+    "categories": [
+      "cs.LG",
+      "eess.SP"
+    ],
+    "published": "2026-12-14T18:52:48+00:00",
+    "updated": "2026-12-14T18:52:48+00:00",
+    "url": "http://arxiv.org/abs/2612.22916v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22916v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852580+00:00"
+  },
+  {
+    "arxiv_id": "2612.22912v1",
+    "title": "Unified Weakly Modular Function Guarantees",
+    "authors": [
+      "Rares-Mihail Neagu",
+      "Sriram Pemmaraju",
+      "Bijaya Adhikari"
+    ],
+    "abstract": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in batch active learning and gradient matching, respectively. Both problems can be formulated as maximizing a monotone set function under a cardinality constraint. A natural approach is batch greedy, which selects in each round the items with the largest individual marginal gains. The performance of batch greedy is characterized by the submodularity and supermodularity ratios $γ$ and $η$, which capture how the joint gain of a set of items differs from the sum of their individual gains. The standard approximation guarantee of $1-e^{-γη}$ never exceeds $1-1/e$ of the optimum, even for modular functions, on which batch greedy is optimal. We bridge this gap by incorporating curvature $α$, the largest fraction of its marginal gain that an item can lose as the selected set grows. We prove that batch greedy attains at least $\\frac{1}α(1-e^{-αγη})$ of the optimum. This guarantee approaches $γη$ as $α$ tends to zero and recovers optimality for modular functions. We also derive a complementary guarantee based on inverse curvature, which captures how much marginal gains can increase. A unified recursive argument establishes both guarantees and recovers six known results. In batch active learning with label noise variance of at least $0.3$, our combined guarantee proves that batch greedy achieves greater information gain than a uniformly random set of the same size in expectation on 50 of 60 instances, compared with 33 for the corresponding guarantee without curvature.",
+    "categories": [
+      "cs.LG",
+      "cs.DS"
+    ],
+    "published": "2026-12-14T18:51:28+00:00",
+    "updated": "2026-12-14T18:51:28+00:00",
+    "url": "http://arxiv.org/abs/2612.22912v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22912v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852587+00:00"
+  },
+  {
+    "arxiv_id": "2612.22908v1",
+    "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+    "authors": [
+      "Finn Boyer",
+      "Philipp Gessler",
+      "Ross Knapman",
+      "Karin Everschor-Sitte",
+      "Atreya Majumdar"
+    ],
+    "abstract": "Reliable transport of magnetic solitons such as skyrmions is hindered by material inhomogeneities that can pin or deflect their motion. Here, we demonstrate that reinforcement learning exploits the skyrmion's motion to achieve adaptive transport without prior knowledge of the defect landscape. Using only recent skyrmion motion and applied currents, the controller adjusts the drive-direction. A strategy trained exclusively on single defects transfers to multi-defect landscapes without retraining, while curriculum learning further improves transport through complex disorder. The controller also remains robust to unseen defect strengths and spatial extents. It substantially outperforms constant-direction driving and achieves average travel times close to those of a fully informed numerical benchmark for successfully completed trajectories. These results establish dynamical feedback as an effective strategy for reliable and efficient skyrmion transport through disorder.",
+    "categories": [
+      "cond-mat.dis-nn",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "published": "2026-12-14T18:50:45+00:00",
+    "updated": "2026-12-14T18:50:45+00:00",
+    "url": "http://arxiv.org/abs/2612.22908v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22908v1",
+    "doi": "",
+    "journal_ref": "",
+    "collected_at": "2026-12-15T18:46:46.852594+00:00"
+  }
+]
